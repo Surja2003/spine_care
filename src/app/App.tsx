@@ -88,7 +88,7 @@ export default function App() {
     {
       name: 'Rajesh Kumar',
       condition: 'Back Pain',
-      quote: 'After suffering from chronic back pain for years, I finally found relief at Spine Care. The personalized treatment plan and caring staff made all the difference.',
+      quote: 'After suffering from chronic back pain for years, I finally found relief at HZ Spin Care - Physiotherapy. The personalized treatment plan and caring staff made all the difference.',
       rating: 5
     },
     {
@@ -652,7 +652,7 @@ export default function App() {
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
-                title="Spine Care Physiotherapy Location"
+                title="HZ Spin Care - Physiotherapy Location"
               ></iframe>
             </div>
           </motion.div>

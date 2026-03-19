@@ -50,7 +50,7 @@ export function Navbar() {
               <Activity className="w-6 h-6 text-white" />
             </div>
             <div className="flex flex-col">
-              <span className="font-heading text-xl text-[#1A1A2E]">Spine Care</span>
+              <span className="font-heading text-xl text-[#1A1A2E]">HZ Spin Care -</span>
               <span className="text-xs text-[#5A6470]">Physiotherapy</span>
             </div>
           </a>

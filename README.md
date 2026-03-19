@@ -1,7 +1,7 @@
 
-  # Implement feature immediately
+  # HZ Spin Care - Physiotherapy
 
-  This is a code bundle for Implement feature immediately.
+  This is a code bundle for HZ Spin Care - Physiotherapy.
 
   ## Running the code
 

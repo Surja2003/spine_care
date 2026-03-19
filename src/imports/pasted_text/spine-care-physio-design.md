@@ -2,10 +2,10 @@
 
 Design a premium, calm, trustworthy physiotherapy clinic website for:
 
-Business Name: Spine Care Physiotherapy
+Business Name: HZ Spin Care - Physiotherapy
 Tagline: Heal Better. Move Freely. Live Pain-Free.
 Location: Patliputra, Patna, Bihar
-Specialization: Spine Care, Back Pain Relief, Physiotherapy, Rehabilitation
+Specialization: Spinal Care, Back Pain Relief, Physiotherapy, Rehabilitation
 
 Primary Goal: Maximize appointment bookings via Call & WhatsApp
 Secondary Goal: Build trust, credibility, and local authority

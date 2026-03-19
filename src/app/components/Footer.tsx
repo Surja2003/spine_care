@@ -13,13 +13,13 @@ export function Footer() {
                 <Activity className="w-6 h-6 text-white" />
               </div>
               <div className="flex flex-col">
-                <span className="font-heading text-xl">Spine Care</span>
+                <span className="font-heading text-xl">HZ Spin Care -</span>
                 <span className="text-sm text-gray-400">Physiotherapy</span>
               </div>
             </div>
             <p className="text-gray-400 mb-4 max-w-md">
               Heal Better. Move Freely. Live Pain-Free.<br/>
-              Trusted by 1000+ patients in Patliputra, Patna for expert spine care and physiotherapy.
+              Trusted by 1000+ patients in Patliputra, Patna for expert spinal care and physiotherapy.
             </p>
             <div className="flex gap-4">
               <a href="#" className="w-10 h-10 bg-[#0B6E6E] rounded-full flex items-center justify-center hover:bg-[#74A98A] transition-colors">
@@ -67,7 +67,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-          <p>&copy; 2026 Spine Care Physiotherapy. All rights reserved.</p>
+          <p>&copy; 2026 HZ Spin Care - Physiotherapy. All rights reserved.</p>
         </div>
       </div>
     </footer>
